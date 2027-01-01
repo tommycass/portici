@@ -78,3 +78,4 @@ footer{color:var(--g);font-size:13px;padding-top:60px}footer a{color:inherit}
 .salita img{object-position:70% 30%}.salita .tx h1 span{color:#fff;opacity:.86}
 .salita::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(8,14,26,.86) 12%,rgba(8,14,26,.45) 48%,transparent 78%);border-radius:inherit;pointer-events:none}.salita .tx{z-index:1}
 @media(max-width:860px){.salita{min-height:520px}.salita .tx h1{font-size:30px}}
+.foto img{height:auto}
